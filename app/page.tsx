@@ -1,4 +1,5 @@
 import BulletheartBox from "./components/bulletheart-box";
+import CapstoneBox from "./components/capstone-box";
 import DiscordCloneBox from "./components/discord-clone-box";
 import Header from "./components/header";
 import HealthmaxTrackingBox from "./components/healthmax-tracking-box";
@@ -27,13 +28,10 @@ export default function Page() {
       >
         <Header />
         <div className="flex lg:flex-row sm:flex-col w-full lg:h-full p-7 gap-10 lg:mb-8">
-          <div className="h-full lg:w-[70%] sm:w-full flex flex-col gap-5">
+          <div className="h-full lg:w-[70%] sm:w-full flex flex-col sm:gap-5">
             <BulletheartBox />
             <MarieBox />
-            <DiscordCloneBox />
-            <PortfolioBox />
-            <HealthmaxTrackingBox />
-            <WinfrayBox />
+            <CapstoneBox />
           </div>
           <div className="h-full lg:w-[30%] sm:w-full">
             <RightPanel />

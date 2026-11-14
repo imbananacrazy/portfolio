@@ -15,11 +15,11 @@ export default function Header() {
             Raf Carrière
           </h1>
           <h2 className="sm:text-xs lg:text-lg font-light lg:h-10 text-[#a69cac]">
-            Calgary, Alberta, Canada
+            Calgary
           </h2>
           <h2 className="break-normal lg:h-10 sm:pt-3 text-sm">
-            A SAIT Software Development student with a passion for game, web,
-            and mobile app creation.
+            A Software Development student with a love for game, web, and mobile
+            app design and creation.
           </h2>
         </div>
       </div>
