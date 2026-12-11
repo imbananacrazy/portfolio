@@ -17,7 +17,7 @@ export default function BulletheartBox() {
               <h1 className="text-lg font-bold">BULLETHEART</h1>
               <p className="text-sm">
                 A first-person shooter made in Unreal Engine 5. Development
-                started in September of 2023 and the game has garnered over 700
+                started in September of 2023 and the game has garnered over 750
                 wishlists on Steam.
               </p>
             </div>

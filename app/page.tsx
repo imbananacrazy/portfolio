@@ -1,12 +1,8 @@
 import BulletheartBox from "./components/bulletheart-box";
 import CapstoneBox from "./components/capstone-box";
-import DiscordCloneBox from "./components/discord-clone-box";
 import Header from "./components/header";
-import HealthmaxTrackingBox from "./components/healthmax-tracking-box";
 import MarieBox from "./components/marie-box";
-import PortfolioBox from "./components/portfolio-box";
 import RightPanel from "./components/right-panel";
-import WinfrayBox from "./components/winfray-box";
 
 //Colour palette: https://coolors.co/palette/f1dac4-a69cac-474973-161b33-0d0c1d
 
